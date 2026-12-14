@@ -36,7 +36,7 @@ provider "azurerm" {
 module "storage" {
   source = "git::https://github.com/uncle-sola/idp-module-storage.git?ref=v1.0.0"
 
-  name                = "devidpukstpayments"
+  name                = "devidpuksstpayments"
   resource_group_name = "dev-idp-uks-rg-payments"
   location            = "uksouth"
   containers          = ["invoices"]
